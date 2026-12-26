@@ -1,0 +1,13 @@
+# Read by Cloudflare Pages only; other hosts serve it as an ordinary file.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
+
+# Built files carry a fingerprint in their name, so they never change.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# The free *.pages.dev address shows the same site; keep it out of search results.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
