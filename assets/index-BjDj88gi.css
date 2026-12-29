@@ -1,0 +1,1 @@
+html[data-app] header:not(.top),html[data-app] footer,html[data-app] .tabbar,html[data-app] .bk-nav,html[data-app] nav.foot,html[data-app] .lang>nav.tabs,html[data-app] .google{display:none!important}html[data-app] body{padding-bottom:0!important}
